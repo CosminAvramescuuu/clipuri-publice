@@ -1,0 +1,12 @@
+# Arhiva clipurilor Studentu (nu se șterge nimic)
+
+Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-publice/main/<fișier>`
+
+| Data | Clip | Fișier | Ora | Postat pe | Descrierea (primul rând) |
+|---|---|---|---|---|---|
+| 7.12.2026 | motor-incalzit | fec60f2c6e06c9e9.mp4 | 21:15 | TikTok, Instagram | (reurcat pe 8.12 pentru arhivă) |
+| 8.12.2026 | cheie-keyless | 05d5a71fce76c3c4.mp4 | 12:00 | TikTok, Instagram | Cheia keyless a murit? Mașina tot pornește, dacă știi unde s-o pui 🔑 |
+| 8.12.2026 | baterie-ger | 3b040c6f243ccf49.mp4 | 15:30 | TikTok, Instagram | Pe ger, bateria pierde cam jumătate din putere 🔋❄️ |
+| 8.12.2026 | abs-gheata | a647c90f91270ada.mp4 | 18:00 | TikTok, Instagram | Pe gheață, cu ABS nu pompezi frâna: apeși ferm și ții 🧊🚗 |
+| 8.12.2026 | dot-anvelopa | 73b24f681de4c93c.mp4 | 19:00 | TikTok, Instagram | Ultimele 4 cifre din codul DOT îți spun când a fost fabricată anvelopa 🛞🔍 |
+| 8.12.2026 | martori-culori | 51ed9cf1f8d187c3.mp4 | 20:00 | TikTok, Instagram | Martorii de bord merg ca semaforul 🚦 |
