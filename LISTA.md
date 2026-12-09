@@ -18,3 +18,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 9.12.2026 | cum-turbina | 61efb37da980c09c.mp4 | acum (test „Cum funcționează X”) | TikTok, Instagram | Cum funcționează turbina, explicat pe caiet ✏️ |
 | 9.12.2026 | cum-diferential | a699d731822a8148.mp4 | ~14:37 (programat 16:30) | TikTok, Instagram | Cum funcționează diferențialul, explicat pe caiet ✏️ |
 | 9.12.2026 | cum-calorifer | 8b2be7872c60e7be.mp4 | 16:30 | TikTok, Instagram | Cum funcționează caloriferul de încălzire, explicat pe caiet ✏️🔥 |
+| 9.12.2026 | cum-cutie | e969526ebba24dc4.mp4 | 19:30 | TikTok, Instagram | Cum funcționează cutia de viteze manuală, explicat pe caiet ✏️⚙️ |
