@@ -14,3 +14,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 9.12.2026 | oglinzi-unghi | f81172846d955406.mp4 | 18:00 | TikTok, Instagram | Dacă îți vezi mașina în oglinzile laterale, sunt reglate greșit 🪞 |
 | 9.12.2026 | cabluri-ordine | 9436705fafc44c39.mp4 | 15:30 | TikTok, Instagram | Ordinea corectă la pornirea cu cabluri 🔋⚡ |
 | 9.12.2026 | geamuri-cheie | 314b58a3a9c17d4f.mp4 | 19:00 | TikTok, Instagram | Ții apăsat pe descuiere și coboară toate geamurile 🔑🪟 |
+| 9.12.2026 | ceata-spate | 943b74ca0ae46d8a.mp4 | 20:00 | TikTok, Instagram | Lampa de ceață din spate doar sub 50 m vizibilitate 🌫️🚨 |
