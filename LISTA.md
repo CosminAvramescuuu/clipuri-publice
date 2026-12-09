@@ -12,3 +12,5 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 8.12.2026 | martori-culori | 51ed9cf1f8d187c3.mp4 | 20:00 | TikTok, Instagram | Martorii de bord merg ca semaforul 🚦 |
 | 9.12.2026 | rezervor-jumatate | 79f26fca83ee81d8.mp4 | 12:00 | TikTok, Instagram | Iarna nu mergi pe rezervă: regula jumătății ⛽❄️ |
 | 9.12.2026 | oglinzi-unghi | f81172846d955406.mp4 | 18:00 | TikTok, Instagram | Dacă îți vezi mașina în oglinzile laterale, sunt reglate greșit 🪞 |
+| 9.12.2026 | cabluri-ordine | 9436705fafc44c39.mp4 | 15:30 | TikTok, Instagram | Ordinea corectă la pornirea cu cabluri 🔋⚡ |
+| 9.12.2026 | geamuri-cheie | 314b58a3a9c17d4f.mp4 | 19:00 | TikTok, Instagram | Ții apăsat pe descuiere și coboară toate geamurile 🔑🪟 |
