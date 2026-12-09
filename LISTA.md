@@ -10,3 +10,5 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 8.12.2026 | abs-gheata | a647c90f91270ada.mp4 | 18:00 | TikTok, Instagram | Pe gheață, cu ABS nu pompezi frâna: apeși ferm și ții 🧊🚗 |
 | 8.12.2026 | dot-anvelopa | 73b24f681de4c93c.mp4 | 19:00 | TikTok, Instagram | Ultimele 4 cifre din codul DOT îți spun când a fost fabricată anvelopa 🛞🔍 |
 | 8.12.2026 | martori-culori | 51ed9cf1f8d187c3.mp4 | 20:00 | TikTok, Instagram | Martorii de bord merg ca semaforul 🚦 |
+| 9.12.2026 | rezervor-jumatate | 79f26fca83ee81d8.mp4 | 12:00 | TikTok, Instagram | Iarna nu mergi pe rezervă: regula jumătății ⛽❄️ |
+| 9.12.2026 | oglinzi-unghi | f81172846d955406.mp4 | 18:00 | TikTok, Instagram | Dacă îți vezi mașina în oglinzile laterale, sunt reglate greșit 🪞 |
