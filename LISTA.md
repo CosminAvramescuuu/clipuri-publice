@@ -11,9 +11,10 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 8.12.2026 | dot-anvelopa | 73b24f681de4c93c.mp4 | 19:00 | TikTok, Instagram | Ultimele 4 cifre din codul DOT îți spun când a fost fabricată anvelopa 🛞🔍 |
 | 8.12.2026 | martori-culori | 51ed9cf1f8d187c3.mp4 | 20:00 | TikTok, Instagram | Martorii de bord merg ca semaforul 🚦 |
 | 9.12.2026 | rezervor-jumatate | 79f26fca83ee81d8.mp4 | 12:00 | TikTok, Instagram | Iarna nu mergi pe rezervă: regula jumătății ⛽❄️ |
-| 9.12.2026 | oglinzi-unghi | f81172846d955406.mp4 | 18:00 | TikTok, Instagram | Dacă îți vezi mașina în oglinzile laterale, sunt reglate greșit 🪞 |
+| 9.12.2026 | oglinzi-unghi | f81172846d955406.mp4 | 21:00 (mutat de la 18:00) | TikTok, Instagram | Dacă îți vezi mașina în oglinzile laterale, sunt reglate greșit 🪞 |
 | 9.12.2026 | cabluri-ordine | 9436705fafc44c39.mp4 | 15:30 | TikTok, Instagram | Ordinea corectă la pornirea cu cabluri 🔋⚡ |
-| 9.12.2026 | geamuri-cheie | 314b58a3a9c17d4f.mp4 | 19:00 | TikTok, Instagram | Ții apăsat pe descuiere și coboară toate geamurile 🔑🪟 |
-| 9.12.2026 | ceata-spate | 943b74ca0ae46d8a.mp4 | 20:00 | TikTok, Instagram | Lampa de ceață din spate doar sub 50 m vizibilitate 🌫️🚨 |
+| 9.12.2026 | geamuri-cheie | 314b58a3a9c17d4f.mp4 | 10.12 09:00 (mutat de la 9.12 19:00) | TikTok, Instagram | Ții apăsat pe descuiere și coboară toate geamurile 🔑🪟 |
+| 9.12.2026 | ceata-spate | 943b74ca0ae46d8a.mp4 | 18:00 (mutat de la 20:00) | TikTok, Instagram | Lampa de ceață din spate doar sub 50 m vizibilitate 🌫️🚨 |
 | 9.12.2026 | cum-turbina | 61efb37da980c09c.mp4 | acum (test „Cum funcționează X”) | TikTok, Instagram | Cum funcționează turbina, explicat pe caiet ✏️ |
-| 9.12.2026 | cum-diferential | a699d731822a8148.mp4 | 16:30 | TikTok, Instagram | Cum funcționează diferențialul, explicat pe caiet ✏️ |
+| 9.12.2026 | cum-diferential | a699d731822a8148.mp4 | ~14:37 (programat 16:30) | TikTok, Instagram | Cum funcționează diferențialul, explicat pe caiet ✏️ |
+| 9.12.2026 | cum-calorifer | 8b2be7872c60e7be.mp4 | 16:30 | TikTok, Instagram | Cum funcționează caloriferul de încălzire, explicat pe caiet ✏️🔥 |
