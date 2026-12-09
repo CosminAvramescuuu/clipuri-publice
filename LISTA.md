@@ -15,3 +15,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 9.12.2026 | cabluri-ordine | 9436705fafc44c39.mp4 | 15:30 | TikTok, Instagram | Ordinea corectă la pornirea cu cabluri 🔋⚡ |
 | 9.12.2026 | geamuri-cheie | 314b58a3a9c17d4f.mp4 | 19:00 | TikTok, Instagram | Ții apăsat pe descuiere și coboară toate geamurile 🔑🪟 |
 | 9.12.2026 | ceata-spate | 943b74ca0ae46d8a.mp4 | 20:00 | TikTok, Instagram | Lampa de ceață din spate doar sub 50 m vizibilitate 🌫️🚨 |
+| 9.12.2026 | cum-turbina | 61efb37da980c09c.mp4 | acum (test „Cum funcționează X”) | TikTok, Instagram | Cum funcționează turbina, explicat pe caiet ✏️ |
