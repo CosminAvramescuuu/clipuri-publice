@@ -19,4 +19,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 9.12.2026 | cum-diferential | a699d731822a8148.mp4 | ~14:37 (programat 16:30) | TikTok, Instagram | Cum funcționează diferențialul, explicat pe caiet ✏️ |
 | 9.12.2026 | cum-calorifer | 8b2be7872c60e7be.mp4 | 16:30 | TikTok, Instagram | Cum funcționează caloriferul de încălzire, explicat pe caiet ✏️🔥 |
 | 9.12.2026 | cum-cutie | e969526ebba24dc4.mp4 | 19:30 | TikTok, Instagram | Cum funcționează cutia de viteze manuală, explicat pe caiet ✏️⚙️ |
-| 9.12.2026 | cum-ambreiaj | 3a73cc8865140b5b.mp4 | acum (~19:45, prima cu piese 3D) | TikTok, Instagram | Cum funcționează ambreiajul, explicat pe caiet, în 3D ✏️⚙️ |
+| 9.12.2026 | cum-ambreiaj | 3a73cc8865140b5b.mp4 | ~21:43 (postat imediat, prima cu piese 3D) | TikTok, Instagram | Cum funcționează ambreiajul, explicat pe caiet, în 3D ✏️⚙️ |
