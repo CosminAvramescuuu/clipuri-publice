@@ -23,3 +23,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 10.12.2026 | follow-roata | b15c5d9cba599165.mp4 | 12:00 (clip special: cerere de follow) | TikTok, Instagram | 320.000 de vizualizări și doar 3.334 de urmăritori: repari roata? ⚙️ |
 | 10.12.2026 | cum-bujia | a14c3495e94cf684.mp4 | 11:30 | TikTok, Instagram | De ce benzina are bujii și dieselul nu? Explicat în 3D ✏️⚡ |
 | 10.12.2026 | consum-iarna | 791d554e4315eb03.mp4 | 14:00 | TikTok, Instagram | De ce mașina consumă mai mult iarna ❄️⛽ |
+| 10.12.2026 | cum-abs | 8fe34412c9b52679.mp4 | 16:30 | TikTok, Instagram | Cum funcționează ABS-ul? Explicat în 3D ✏️🛑 |
