@@ -24,3 +24,5 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 10.12.2026 | cum-bujia | a14c3495e94cf684.mp4 | 11:30 | TikTok, Instagram | De ce benzina are bujii și dieselul nu? Explicat în 3D ✏️⚡ |
 | 10.12.2026 | consum-iarna | 791d554e4315eb03.mp4 | 14:00 | TikTok, Instagram | De ce mașina consumă mai mult iarna ❄️⛽ |
 | 10.12.2026 | cum-abs | 8fe34412c9b52679.mp4 | 16:30 | TikTok, Instagram | Cum funcționează ABS-ul? Explicat în 3D ✏️🛑 |
+| 10.12.2026 | frane-scartaie | 73b38153c94d5c82.mp4 | 19:00 | TikTok, Instagram | De ce scârțâie frânele dimineața 🛞 |
+| 10.12.2026 | cum-termostat | 58d757bbf9119a58.mp4 | 21:00 | TikTok, Instagram | Cum funcționează termostatul? Explicat în 3D ✏️🌡️ |
