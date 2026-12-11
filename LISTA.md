@@ -29,3 +29,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 11.12.2026 | cum-sport | 0ae64b0b94ddb750.mp4 | 11:30 | TikTok, Instagram | Compresorul mecanic + diferențialul LSD, explicat în 3D ✏️🏁 |
 | 11.12.2026 | cum-alternator | f7cf44f3621538df.mp4 | 16:30 | TikTok, Instagram | Cum funcționează alternatorul și de ce se strică, explicat în 3D ✏️⚡ |
 | 11.12.2026 | cum-locomotiva | 83a681d7129f3f48.mp4 | 21:00 | TikTok, Instagram | Tracțiunea diesel-hidraulică la locomotive, explicată în 3D ✏️🚂 |
+| 11.12.2026 | ger-masina | a31cbe8f3d247f35.mp4 | 14:00 | TikTok, Instagram | Ce nu lași în mașină pe ger: doze, sticle, telefonul 🥶 |
