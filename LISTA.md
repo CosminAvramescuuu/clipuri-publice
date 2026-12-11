@@ -26,3 +26,6 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 10.12.2026 | cum-abs | 8fe34412c9b52679.mp4 | 16:30 | TikTok, Instagram | Cum funcționează ABS-ul? Explicat în 3D ✏️🛑 |
 | 10.12.2026 | frane-scartaie | 73b38153c94d5c82.mp4 | 19:00 | TikTok, Instagram | De ce scârțâie frânele dimineața 🛞 |
 | 10.12.2026 | cum-termostat | 58d757bbf9119a58.mp4 | 21:00 | TikTok, Instagram | Cum funcționează termostatul? Explicat în 3D ✏️🌡️ |
+| 11.12.2026 | cum-sport | 0ae64b0b94ddb750.mp4 | 11:30 | TikTok, Instagram | Compresorul mecanic + diferențialul LSD, explicat în 3D ✏️🏁 |
+| 11.12.2026 | cum-alternator | f7cf44f3621538df.mp4 | 16:30 | TikTok, Instagram | Cum funcționează alternatorul și de ce se strică, explicat în 3D ✏️⚡ |
+| 11.12.2026 | cum-locomotiva | 83a681d7129f3f48.mp4 | 21:00 | TikTok, Instagram | Tracțiunea diesel-hidraulică la locomotive, explicată în 3D ✏️🚂 |
