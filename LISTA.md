@@ -32,6 +32,6 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 11.12.2026 | ger-masina | a31cbe8f3d247f35.mp4 | 14:00 | TikTok, Instagram | Ce nu lași în mașină pe ger: doze, sticle, telefonul 🥶 |
 | 11.12.2026 | profil-iarna | 82fd7175c235f141.mp4 | 19:00 | TikTok, Instagram | Anvelopele de iarnă: legale la 1,6 mm, dar pe zăpadă sub 4 mm nu mai țin ❄️ |
 | 11.12.2026 | frana-mana-ger | ae26b027a1a42fe4.mp4 | acum (în locul celui de 09:00) | TikTok, Instagram | Frâna de mână trasă pe ger poate îngheța 🥶 |
-| 0a7ec7125dadf559.mp4 | apa-calda-parbriz | 12.12.2026 | Studentu |
-| 31bfc61a866a4cff.mp4 | fulg-ms | 12.12.2026 | Studentu |
-| ba0bf0c1fb0bb4ba.mp4 | zapada-plafon | 12.12.2026 | Studentu |
+| 12.12.2026 | apa-calda-parbriz | 0a7ec7125dadf559.mp4 | 09:00 | TikTok, Instagram | De ce nu torni apă caldă pe parbrizul înghețat 🥶 |
+| 12.12.2026 | fulg-ms | 31bfc61a866a4cff.mp4 | 14:00 | TikTok, Instagram | M+S nu e destul: caută fulgul pe munte (3PMSF) ❄️ |
+| 12.12.2026 | zapada-plafon | ba0bf0c1fb0bb4ba.mp4 | 19:00 | TikTok, Instagram | De ce cureți zăpada și de pe plafon 🚗 |
