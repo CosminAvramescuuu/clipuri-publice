@@ -36,3 +36,5 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 12.12.2026 | fulg-ms | 31bfc61a866a4cff.mp4 | 14:00 | TikTok, Instagram | M+S nu e destul: caută fulgul pe munte (3PMSF) ❄️ |
 | 12.12.2026 | zapada-plafon | ba0bf0c1fb0bb4ba.mp4 | 19:00 | TikTok, Instagram | De ce cureți zăpada și de pe plafon 🚗 |
 | 12.12.2026 | cum-frane | 46456de17d99b641.mp4 | 11:30 | TikTok, Instagram | Cum funcționează frânele cu disc, în 3D |
+| 12.12.2026 | cum-demaror | 2f0a6638a3b61120.mp4 | 16:30 | TikTok, Instagram | Cum funcționează demarorul, în 3D |
+| 12.12.2026 | cum-amortizor | a54ca9761c53ac5b.mp4 | 21:00 | TikTok, Instagram | Cum funcționează amortizorul, în 3D |
