@@ -35,3 +35,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 12.12.2026 | apa-calda-parbriz | 0a7ec7125dadf559.mp4 | 09:00 | TikTok, Instagram | De ce nu torni apă caldă pe parbrizul înghețat 🥶 |
 | 12.12.2026 | fulg-ms | 31bfc61a866a4cff.mp4 | 14:00 | TikTok, Instagram | M+S nu e destul: caută fulgul pe munte (3PMSF) ❄️ |
 | 12.12.2026 | zapada-plafon | ba0bf0c1fb0bb4ba.mp4 | 19:00 | TikTok, Instagram | De ce cureți zăpada și de pe plafon 🚗 |
+| 12.12.2026 | cum-frane | 46456de17d99b641.mp4 | 11:30 | TikTok, Instagram | Cum funcționează frânele cu disc, în 3D |
