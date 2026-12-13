@@ -42,3 +42,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 13.12.2026 | lichid-parbriz-vara | 6597bce03451169c.mp4 | 14:00 | TikTok, Instagram | Lichid de parbriz de vară pe ger |
 | 13.12.2026 | geamuri-aburite | 28c3707464613b4c.mp4 | 19:00 | TikTok, Instagram | Geamuri aburite iarna: AC + aer din afară |
 | 13.12.2026 | cum-servodirectie | 8c03a450e801845f.mp4 | 11:30 | TikTok, Instagram | Cum funcționează servodirecția (3D) |
+| 13.12.2026 | cum-baterie | 7ae35fd59fae22a3.mp4 | 16:30 | TikTok, Instagram | Ce e în bateria mașinii (3D) |
