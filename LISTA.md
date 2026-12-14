@@ -43,7 +43,7 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 13.12.2026 | geamuri-aburite | 28c3707464613b4c.mp4 | 19:00 | TikTok, Instagram | Geamuri aburite iarna: AC + aer din afară |
 | 13.12.2026 | cum-servodirectie | 8c03a450e801845f.mp4 | 11:30 | TikTok, Instagram | Cum funcționează servodirecția (3D) |
 | 13.12.2026 | cum-baterie | 7ae35fd59fae22a3.mp4 | 16:30 | TikTok, Instagram | Ce e în bateria mașinii (3D) |
-| 15.12.2026 | plecare-a-doua | bf93e66d50cc8655.mp4 | 09:00 | TikTok, Instagram | Pleci pe zăpadă în a doua, nu în întâi |
+| 14.12.2026 | plecare-a-doua | bf93e66d50cc8655.mp4 | 20:00 | TikTok, Instagram | Pleci pe zăpadă în a doua, nu în întâi |
 | 14.12.2026 | cum-airbag | 96a8243dfd509603.mp4 | 21:00 | TikTok, Instagram | Cum funcționează airbagul (3D) |
-| 15.12.2026 | cum-injector | d1e717016f527a1e.mp4 | 11:30 | TikTok, Instagram | Cum funcționează injectorul (3D) |
-| 15.12.2026 | spirala-diesel | 6d3a6533f7136022.mp4 | 14:00 | TikTok, Instagram | Diesel pe ger: aștepți spirala |
+| 14.12.2026 | cum-injector | d1e717016f527a1e.mp4 | 20:30 | TikTok, Instagram | Cum funcționează injectorul (3D) |
+| 14.12.2026 | spirala-diesel | 6d3a6533f7136022.mp4 | 21:30 | TikTok, Instagram | Diesel pe ger: aștepți spirala |
