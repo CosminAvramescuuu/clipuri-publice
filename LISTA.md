@@ -49,3 +49,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 14.12.2026 | spirala-diesel | 6d3a6533f7136022.mp4 | 21:30 | TikTok, Instagram | Diesel pe ger: aștepți spirala |
 | 15.12.2026 | ambreiaj-ger | 42f02cbbe31d44df.mp4 | 09:00 | TikTok, Instagram | Pe ger apeși ambreiajul când pornești |
 | 15.12.2026 | cum-frana-mana | dfbcb97666ad0067.mp4 | 11:30 | TikTok, Instagram | Cum funcționează frâna de mână (3D) |
+| 15.12.2026 | cum-cutie-automata | e5d13fae38b85044.mp4 | 14:00 | TikTok, Instagram | Cum funcționează cutia automată (3D) |
