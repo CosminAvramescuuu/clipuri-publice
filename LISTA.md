@@ -50,3 +50,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 15.12.2026 | ambreiaj-ger | 42f02cbbe31d44df.mp4 | 09:00 | TikTok, Instagram | Pe ger apeși ambreiajul când pornești |
 | 15.12.2026 | cum-frana-mana | dfbcb97666ad0067.mp4 | 11:30 | TikTok, Instagram | Cum funcționează frâna de mână (3D) |
 | 15.12.2026 | cum-cutie-automata | e5d13fae38b85044.mp4 | 14:00 | TikTok, Instagram | Cum funcționează cutia automată (3D) |
+| 15.12.2026 | cum-catalizator | 0ab2c8ecfee8d518.mp4 | 16:30 | TikTok, Instagram | Cum funcționează catalizatorul și filtrul de particule (3D) |
