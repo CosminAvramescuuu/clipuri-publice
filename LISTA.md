@@ -55,3 +55,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 16.12.2026 | cum-distributie | eadfbf4a8d9082b1.mp4 | 14:00 | TikTok, Instagram | Cum funcționează distribuția (3D) |
 | 16.12.2026 | cum-4x4 | d8980ed3ce4d9b99.mp4 | 16:30 | TikTok, Instagram | Cum funcționează tracțiunea 4x4 (3D) |
 | 16.12.2026 | motorina-ger | f9fda2da625f4368.mp4 | 19:00 | TikTok, Instagram | Motorina de vară se îngroașă pe ger |
+| 16.12.2026 | cum-climatizare | 3c44612a0ccaae1f.mp4 | 21:00 | TikTok, Instagram | Cum funcționează climatizarea și geamul aburit (3D) |
