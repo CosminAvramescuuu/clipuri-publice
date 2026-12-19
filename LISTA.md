@@ -59,3 +59,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 18.12.2026 | cum-esp | 327abd5dda4a5fca.mp4 | 16:30 | TikTok, Instagram | Cum funcționează ESP-ul (3D) |
 | 18.12.2026 | cum-centura | 388f45d3600e7604.mp4 | 09:00 | TikTok, Instagram | Cum funcționează centura de siguranță (3D) |
 | 19.12.2026 | pod-polei | b39d40fb6ec95d9a.mp4 | 11:30 | TikTok, Instagram | Podurile îngheață primele (iarnă) |
+| 19.12.2026 | senzori-zapada | e28209208c301f87.mp4 | 19:00 | TikTok, Instagram | Senzorii acoperiți de zăpadă (iarnă) |
