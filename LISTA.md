@@ -56,7 +56,7 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 16.12.2026 | cum-4x4 | d8980ed3ce4d9b99.mp4 | 16:30 | TikTok, Instagram | Cum funcționează tracțiunea 4x4 (3D) |
 | 16.12.2026 | motorina-ger | f9fda2da625f4368.mp4 | 19:00 | TikTok, Instagram | Motorina de vară se îngroașă pe ger |
 | 16.12.2026 | cum-climatizare | 3c44612a0ccaae1f.mp4 | 21:00 | TikTok, Instagram | Cum funcționează climatizarea și geamul aburit (3D) |
-| 18.12.2026 | cum-esp | 327abd5dda4a5fca.mp4 | 16:30 | TikTok, Instagram | Cum funcționează ESP-ul (3D) |
-| 18.12.2026 | cum-centura | 388f45d3600e7604.mp4 | 09:00 | TikTok, Instagram | Cum funcționează centura de siguranță (3D) |
+| 19.12.2026 | cum-esp | 327abd5dda4a5fca.mp4 | 16:30 | TikTok, Instagram | Cum funcționează ESP-ul (3D) |
+| 19.12.2026 | cum-centura | 388f45d3600e7604.mp4 | 09:00 | TikTok, Instagram | Cum funcționează centura de siguranță (3D) |
 | 19.12.2026 | pod-polei | b39d40fb6ec95d9a.mp4 | 11:30 | TikTok, Instagram | Podurile îngheață primele (iarnă) |
 | 19.12.2026 | senzori-zapada | e28209208c301f87.mp4 | 19:00 | TikTok, Instagram | Senzorii acoperiți de zăpadă (iarnă) |
