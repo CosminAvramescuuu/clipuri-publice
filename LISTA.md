@@ -60,3 +60,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 21.12.2026 | cum-centura | 388f45d3600e7604.mp4 | 09:00 | TikTok, Instagram | Cum funcționează centura de siguranță (3D) |
 | 21.12.2026 | pod-polei | b39d40fb6ec95d9a.mp4 | 11:30 | TikTok, Instagram | Podurile îngheață primele (iarnă) |
 | 21.12.2026 | senzori-zapada | e28209208c301f87.mp4 | 19:00 | TikTok, Instagram | Senzorii acoperiți de zăpadă (iarnă) |
+| 21.12.2026 | cum-keyless | c46dae75ee371da2.mp4 | 14:00 | TikTok, Instagram | Cum funcționează cheia keyless (3D) |
