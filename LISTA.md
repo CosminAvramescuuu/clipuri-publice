@@ -62,4 +62,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 21.12.2026 | senzori-zapada | e28209208c301f87.mp4 | 19:00 | TikTok, Instagram | Senzorii acoperiți de zăpadă (iarnă) |
 | 21.12.2026 | cum-keyless | c46dae75ee371da2.mp4 | 14:00 | TikTok, Instagram | Cum funcționează cheia keyless (3D) |
 | 21.12.2026 | cum-turbo-bd | fe5fdb7bcc37a7cb.mp4 | 21:00 | TikTok, Instagram | Turbo pe benzină vs motorină (3D) |
-| 22.12.2026 | cum-egr | c68bcc7d70de84b6.mp4 | 09:00 | TikTok, Instagram | Cum funcționează supapa EGR (3D) |
+| 22.12.2026 | cum-egr | c68bcc7d70de84b6.mp4 | 14:00 | TikTok, Instagram | Cum funcționează supapa EGR (3D) |
