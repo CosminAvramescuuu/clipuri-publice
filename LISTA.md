@@ -64,3 +64,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 21.12.2026 | cum-turbo-bd | fe5fdb7bcc37a7cb.mp4 | 21:00 | TikTok, Instagram | Turbo pe benzină vs motorină (3D) |
 | 22.12.2026 | cum-egr | c68bcc7d70de84b6.mp4 | 14:00 | TikTok, Instagram | Cum funcționează supapa EGR (3D) |
 | 22.12.2026 | esp-zapada | d37c96a7788199b9.mp4 | 11:30 | TikTok, Instagram | Blocat în zăpadă: ESP OFF ca să ieși |
+| 22.12.2026 | cum-start-stop | eb29c3a63ed282a8.mp4 | 16:30 | TikTok, Instagram | Cum funcționează start-stop (3D) |
