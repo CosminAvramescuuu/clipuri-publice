@@ -69,4 +69,4 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 22.12.2026 | cum-volanta | 3211b1d23e190b49.mp4 | 21:00 | TikTok, Instagram | Cum funcționează volanta cu masă dublă (3D) |
 | 22.12.2026 | dsg-3d | fe5e62ea850f6efa.mp4 | 21:44 | TikTok, Instagram | Cum funcționează cutia DSG: două cutii într-una, explicat în 3D |
 | 23.12.2026 | common-rail-3d | 16c1093d9fd4d234.mp4 | — | nepostat | Prima variantă common rail (înlocuită de a317714b33d1059e) |
-| 23.12.2026 | common-rail-3d | a317714b33d1059e.mp4 | 09:00 | TikTok, Instagram | Cum funcționează injecția common rail: 2.000 de bari, explicat în 3D (varianta finală) |
+| 23.12.2026 | common-rail-3d | a317714b33d1059e.mp4 | 09:00 TikTok, 13:43 Instagram | TikTok, Instagram | Cum funcționează injecția common rail: 2.000 de bari, explicat în 3D (varianta finală) |
