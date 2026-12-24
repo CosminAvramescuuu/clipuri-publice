@@ -70,5 +70,5 @@ Linkul unui clip: `https://raw.githubusercontent.com/CosminAvramescuuu/clipuri-p
 | 22.12.2026 | dsg-3d | fe5e62ea850f6efa.mp4 | 21:44 | TikTok, Instagram | Cum funcționează cutia DSG: două cutii într-una, explicat în 3D |
 | 23.12.2026 | common-rail-3d | 16c1093d9fd4d234.mp4 | — | nepostat | Prima variantă common rail (înlocuită de a317714b33d1059e) |
 | 23.12.2026 | common-rail-3d | a317714b33d1059e.mp4 | 09:00 TikTok, 13:43 Instagram | TikTok, Instagram | Cum funcționează injecția common rail: 2.000 de bari, explicat în 3D (varianta finală) |
-| 24.12.2026 | hibrid-3d | ed43ace80d07bfb7.mp4 | 13:34 TikTok, 13:35 Instagram | TikTok, Instagram | Cum funcționează motorul hibrid: 3 motoare și angrenajul planetar, explicat în 3D |
-| 24.12.2026 | hibrid-3d (Instagram, comprimat) | f6b90fe6bef5502f.mp4 | Instagram | Instagram | Aceeași lecție hibrid, comprimată pentru Instagram (97 MB → mai mic) |
+| 24.12.2026 | hibrid-3d | ed43ace80d07bfb7.mp4 | 13:34 TikTok, 13:37 Instagram | TikTok, Instagram | Cum funcționează motorul hibrid: 3 motoare și angrenajul planetar, explicat în 3D |
+| 24.12.2026 | hibrid-3d (Instagram, comprimat) | f6b90fe6bef5502f.mp4 | — | nepostat | Aceeași lecție hibrid comprimată (40 MB); nefolosită, varianta mare a intrat pe Instagram |
